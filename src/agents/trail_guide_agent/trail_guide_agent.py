@@ -21,7 +21,7 @@ project_client = AIProjectClient(
 agent = project_client.agents.create_version(
     agent_name=os.environ["AGENT_NAME"],
     definition=PromptAgentDefinition(
-        model=os.getenv("MODEL_NAME", "gpt-6.1-sol"),  # Use Global Standard model
+        model=os.getenv("MODEL_NAME", "gpt-6.2-astra"),  # Use Global Standard model
         instructions=instructions,
     ),
 )
