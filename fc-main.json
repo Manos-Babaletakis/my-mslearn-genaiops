@@ -1,6 +1,0 @@
-﻿{
-  "name": "github-actions-immutable",
-  "issuer": "https://token.actions.githubusercontent.com",
-  "subject": "repo:Manos-Babaletakis@68532988/my-mslearn-genaiops@1470386314:ref:refs/heads/main",
-  "audiences": ["api://AzureADTokenExchange"]
-}
